@@ -3,5 +3,6 @@ teste profissional
 segunda etapa, realizando testes de conhecimento
 
 teste merge 3
+teste merge 2
 
 agora fazendo o caminho de volta no teste merge
